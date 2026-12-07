@@ -1,11 +1,24 @@
-> **CultureReset fork of [lxc/lxc](https://github.com/lxc/lxc).** LXC - Linux Containers.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/lxc/lxc).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of [lxc/lxc](https://github.com/lxc/lxc). LXC - Linux Containers.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **License:** see upstream; this fork does not change it.
+
+### What this fork changes
+
+Compared with upstream `main` (checked 2026-12-07), the default branch `main` has 1 CultureReset commit and is 16 upstream commits behind:
+
+- `026b198` (2026-11-11) "docs: add a clear README of what this repo is and how it works". This added an 11-line "CultureReset fork" banner at the top of `README.md`. No code, config or other files changed. This section replaces that banner.
+
+The default branch has **no code changes**. Everything below this section is upstream's code and README as of the last sync.
+
+- Branch `claude/repo-code-analysis-y4n1k7`: 1 commit (2026-09-29) with an earlier draft of a README-only change. It has no code changes.
+
+**Last month (since 2026-11-07):** `026b198` 2026-11-11 docs: add a clear README of what this repo is and how it works.
+
+For updates and issues, use [upstream](https://github.com/lxc/lxc). The upstream README follows unchanged.
 
 ---
 
